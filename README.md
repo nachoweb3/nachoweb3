@@ -91,19 +91,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nachoweb3&theme=redical&bg_color=0d1117&color=8b5cf6&line=f59e0b&point=ffffff&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://metrics.lecoq.io/nachoweb3?template=classic&config.timezone=Europe%2FMadrid&languages=1&achievements=1&activity=1&followup=1" alt="metrics" />
-</p>
-
----
-
-## 🏆 Trophies · Trofeos
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nachoweb3&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
+  <img src="https://ghchart.rshah.org/8b5cf6/nachoweb3" alt="contribution chart" />
 </p>
 
 ---
@@ -142,9 +130,7 @@ Collecting every GitHub achievement that exists. Progress:
 ## 🎖️ Holopin · Insignias digitales
 
 <p align="center">
-  <a href="https://holopin.io/@nachoweb3">
-    <img src="https://holopin.me/nachoweb3" alt="Holopin badges" />
-  </a>
+  <a href="https://holopin.io/@nachoweb3">Holopin badges (coming soon)</a>
 </p>
 
 ---
