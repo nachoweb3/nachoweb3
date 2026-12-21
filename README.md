@@ -114,6 +114,12 @@ Collecting every GitHub achievement that exists. Progress:
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nachoweb3&theme=radical" alt="most commit language" />
 </p>
 
+## 📊 Metrics · Métricas (auto-generated)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nachoweb3/nachoweb3/main/github-metrics.svg" alt="github metrics" />
+</p>
+
 ## 🎖️ Holopin · Insignias digitales
 
 <p align="center">
