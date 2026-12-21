@@ -1,4 +1,5 @@
-```text
+<div align="center">
+<pre>
 ███████████████████████████████████████
 ██  ████  ██  ██ █    █  ████  █    █  ██
 ██   ███  █ ██ █  ████   ████   ████   ██
@@ -17,7 +18,9 @@
 ██   ██    █████  ████  █████   ██
 ██  ████              █      █  ██
 ████████████████████████████████
-```
+</pre>
+</div>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=I+control+the+0s+and+the+1s.;Code+wizard+at+work.;The+void+answers+to+me.;Controlo+los+unos+y+los+ceros." alt="typing" />
