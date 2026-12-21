@@ -83,14 +83,15 @@ Collecting every GitHub achievement that exists. Progress:
 
 | Badge | Name | Status |
 |---|---|---|
-| 🦈 | **Pull Shark** | in progress |
-| 🤪 | **YOLO** | in progress |
-| 🤠 | **Quickdraw** | in progress |
-| 👯 | **Pair Extraordinaire** | in progress |
-| 🧠 | **Galaxy Brain** | in progress |
+| 🦈 | **Pull Shark** | ✅ unlocked |
+| 🤪 | **YOLO** | ✅ unlocked |
+| 🤠 | **Quickdraw** | ✅ unlocked |
+| 👯 | **Pair Extraordinaire** | ✅ unlocked |
+| 🧠 | **Galaxy Brain** | ✅ unlocked |
 | ⭐ | **Starstruck** | needs 16 ⭐ on one repo |
 | 💖 | **Public Sponsor** | optional (costs $) |
-| ❤️ | **Heart On Your Sleeve** | in progress |
+| ❤️ | **Heart On Your Sleeve** | ✅ unlocked |
+| 🧙 | **Open Sourcerer** | ✅ unlocked |
 
 > Want the full unlock guide? See [github-achievements-guide](https://github.com/6t9xstar/github-achievements-guide).
 
