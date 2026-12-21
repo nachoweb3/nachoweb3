@@ -154,6 +154,20 @@ Collecting every GitHub achievement that exists. Progress:
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="dev quote" />
 </p>
 
+## 💰 Support · Apoya el vacío
+
+<p align="center">
+  <a href="https://github.com/sponsors/nachoweb3"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-0d1117?style=for-the-badge&logo=github-sponsors&logoColor=ea4aaa" /></a>
+</p>
+
+**Solana (SOL)** — `7aoe8ThNgozBeLHmGP4axizriHSG4qX3ezRMG2Tey2u3`
+
+```
+7aoe8ThNgozBeLHmGP4axizriHSG4qX3ezRMG2Tey2u3
+```
+
+> Send SOL (or any SPL token) to the address above. No middlemen. The void receives directly. 🧙‍♂️
+
 ## 📡 Contact · Contacto
 
 <p align="center">
