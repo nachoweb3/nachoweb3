@@ -22,6 +22,24 @@
 > **I control the 0s and the 1s.** · *Controlo los unos y los ceros.*
 > **Code wizard.** · *Mago del código.* 🧙‍♂️
 
+```text
+        .  *  .  *  .  *  .  *  .  *  .  *  .
+   . *     .     *     .     *     .     *     .
+        .  *  .  *  .  *  .  *  .  *  .  *  .
+              \   |   /
+               \  |  /
+                \ | /
+            ____\|/____
+           /    /|\              /    / | \             |    /  |  \    |
+         |   /   |   \   |
+          \_/    |    \_/
+                 |
+            .----+----.
+           /     |               '------|------'
+                 |
+            the void answers.
+```
+
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=nachoweb3.nachoweb3&left_text=visitors&right_color=8b5cf6" alt="visitors" />
   <img src="https://img.shields.io/github/followers/nachoweb3?label=followers&style=for-the-badge&color=8b5cf6&labelColor=0d1117" alt="followers" />
@@ -142,6 +160,12 @@ Collecting every GitHub achievement that exists. Progress:
 </p>
 
 ---
+
+## 💬 Dev Quote · Cita
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="dev quote" />
+</p>
 
 ## 📡 Contact · Contacto
 
