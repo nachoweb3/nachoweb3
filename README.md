@@ -158,6 +158,11 @@ Collecting every GitHub achievement that exists. Progress:
 
 <p align="center">
   <a href="https://github.com/nachoweb3"><img src="https://img.shields.io/badge/GitHub-nachoweb3-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+  <a href="https://x.com/nacho_web3_"><img src="https://img.shields.io/badge/X-@nacho__web3__-0d1117?style=for-the-badge&logo=x&logoColor=ffffff" /></a>
+  <a href="https://instagram.com/nacho_web3"><img src="https://img.shields.io/badge/Instagram-@nacho__web3-E4405F?style=for-the-badge&logo=instagram&logoColor=ffffff" /></a>
+  <a href="https://tiktok.com/@nacho_web3"><img src="https://img.shields.io/badge/TikTok-@nacho__web3-000000?style=for-the-badge&logo=tiktok&logoColor=ffffff" /></a>
+  <a href="https://youtube.com/@nacho_web3"><img src="https://img.shields.io/badge/YouTube-@nacho__web3-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff" /></a>
+  <a href="https://t.me/NachoWeb3"><img src="https://img.shields.io/badge/Telegram-NachoWeb3-26A5E4?style=for-the-badge&logo=telegram&logoColor=ffffff" /></a>
   <a href="https://codigoelite.eu"><img src="https://img.shields.io/badge/Web-codigoelite.eu-0d1117?style=for-the-badge&logo=vercel&logoColor=8b5cf6" /></a>
 </p>
 
