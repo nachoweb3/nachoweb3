@@ -8,6 +8,15 @@
 ██  ████   ████   ████   ████   ████   ██
 ██  ████   ████  █    █  ████  █    █  ██
 ███████████████████████████████████████
+████████████████████████████████
+██  ████              █      █  ██
+██  ████   █████  ████  █████   ██
+██  ████   █████  ████  █████   ██
+██  █  █       █      █ █    █  ██
+██  █  █   █████  ████  █████   ██
+██   ██    █████  ████  █████   ██
+██  ████              █      █  ██
+████████████████████████████████
 ```
 
 > **I control the 0s and the 1s.** · *Controlo los unos y los ceros.*
@@ -100,6 +109,17 @@ Collecting every GitHub achievement that exists. Progress:
 > Want the full unlock guide? See [github-achievements-guide](https://github.com/6t9xstar/github-achievements-guide).
 
 ---
+
+## 📈 Summary · Resumen
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nachoweb3&theme=radical" alt="profile details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nachoweb3&theme=radical" alt="repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nachoweb3&theme=radical" alt="most commit language" />
+</p>
 
 ## 🎖️ Holopin · Insignias digitales
 
