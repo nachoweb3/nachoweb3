@@ -32,6 +32,36 @@
 
 ---
 
+## 🎬 Featured project · Proyecto destacado
+
+<table>
+<tr>
+<td valign="top" width="58%">
+  <a href="https://github.com/nachoweb3/elite-editor/blob/main/docs/demo-text-edit.mp4" aria-label="Watch the Elite Editor demo">
+    <img src="https://raw.githubusercontent.com/nachoweb3/elite-editor/main/docs/demo-text-edit.gif" alt="Elite Editor demo: cut a line from the transcript with local Whisper and export the MP4" width="100%" />
+  </a>
+</td>
+<td valign="top" width="42%">
+  <h3>🎞️ Elite Editor</h3>
+  <p><strong>Edit your video like a document.</strong> Free, local-first video editor with a real timeline, text-based editing with local Whisper, reviewed AI edits and FFmpeg export.</p>
+  <p><em>Edita tu vídeo como un documento. Local, gratuito y sin nube.</em></p>
+  <p>✅ Local and private · 🪟 One-step Windows install · 🌐 English / Español · ⚖️ MIT</p>
+  <p>
+    <a href="https://github.com/nachoweb3/elite-editor"><img src="https://img.shields.io/badge/Star_on_GitHub-f59e0b?style=for-the-badge&logo=github&logoColor=0d1117" alt="Star Elite Editor on GitHub" /></a>
+    <a href="https://github.com/nachoweb3/elite-editor/blob/main/docs/demo-text-edit.mp4"><img src="https://img.shields.io/badge/Watch_demo-MP4-8b5cf6?style=for-the-badge&logo=github&logoColor=ffffff" alt="Watch the 37-second demo" /></a>
+  </p>
+  <p>
+    <a href="https://nachoweb3.github.io/elite-editor-landing/"><strong>🌐 Landing page</strong></a> ·
+    <a href="https://github.com/nachoweb3/elite-editor#quick-start-windows"><strong>⬇ Install on Windows</strong></a>
+  </p>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>▶ Demo (37 s, with sound): remove a line from the transcript and export the MP4. <a href="https://github.com/nachoweb3/elite-editor/blob/main/docs/demo-text-edit.mp4">Open the MP4</a>.</sub></p>
+
+---
+
 ## 🛠️ Stack · Arsenal
 
 <p align="center">
